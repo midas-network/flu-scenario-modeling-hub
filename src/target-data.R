@@ -4,7 +4,7 @@ rm(list = ls())
 # Library and System -----------------------------------------------------------
 
 # Installation
-pack_to_install <- c("dplyr", "tidyr")
+pack_to_install <- c("dplyr", "tidyr", "readr")
 if (length(which(!(pack_to_install %in% rownames(installed.packages())))) > 0) {
   pack_to_install <- pack_to_install[which(!(pack_to_install %in%
                                                rownames(installed.packages())))]
@@ -14,6 +14,7 @@ if (length(which(!(pack_to_install %in% rownames(installed.packages())))) > 0) {
 # Library
 library(dplyr)     # for data frame management
 library(tidyr)
+library(readr)
 
 # Prerequisite -----------------------------------------------------------------
 # Source utils function

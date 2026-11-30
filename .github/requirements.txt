@@ -1,3 +1,4 @@
-# Packages required for the truth data update (update 20250417)
+# Packages required for the truth data update (update 20261130)
 dplyr
 tidyr
+readr
